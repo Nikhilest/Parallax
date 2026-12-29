@@ -1,0 +1,9 @@
+*.zip
+HANDOFF.md
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.pytest_cache/
+data/

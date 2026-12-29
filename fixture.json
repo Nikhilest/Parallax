@@ -1,0 +1,22 @@
+{
+  "seed": 29,
+  "width": 160,
+  "height": 120,
+  "focal_px": 145,
+  "target_m": [0, 0.55, 0],
+  "radius_m": 3.1,
+  "camera_height_m": 1.35,
+  "angles_deg": [-58, -50, -42, -34, -26, -18, -10, -2, 6, 14, 22, 30, 38, 46, 54, 62, 50, 38, 26, 14, 2, -10, -22, -34, -46, -58],
+  "objects": [
+    {"class": "seat", "center": [-0.65, 0.43, 0.18], "size": [0.46, 0.86, 0.46]},
+    {"class": "seat", "center": [-0.10, 0.43, 0.18], "size": [0.46, 0.86, 0.46]},
+    {"class": "seat", "center": [0.45, 0.43, 0.18], "size": [0.46, 0.86, 0.46]},
+    {"class": "seat", "center": [0.15, 0.43, -0.55], "size": [0.46, 0.86, 0.46]},
+    {"class": "cabinet", "center": [1.13, 0.60, -0.50], "size": [0.55, 1.20, 0.50]}
+  ],
+  "conditions": {
+    "clean": {"depth_sigma_m": 0, "dropout": 0, "pose_sigma_m": 0, "yaw_sigma_deg": 0},
+    "noisy": {"depth_sigma_m": 0.008, "dropout": 0.10, "pose_sigma_m": 0.025, "yaw_sigma_deg": 0.8},
+    "stress": {"depth_sigma_m": 0.015, "dropout": 0.25, "pose_sigma_m": 0.06, "yaw_sigma_deg": 1.8}
+  }
+}
