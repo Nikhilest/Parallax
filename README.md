@@ -1,4 +1,6 @@
-# Parallax V1
+# Multi-View RGB-D Object Association
+
+*Repository identifier: Parallax · Version 1*
 
 A local, synthetic RGB-D experiment in persistent object identity. The program renders a scene, detects objects, transforms their visible surfaces into world coordinates and compares three ways to assign observations to an inventory. The default detector uses RGB and depth. A separate diagnostic uses reference masks to isolate association errors.
 
